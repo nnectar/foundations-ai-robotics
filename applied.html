@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applied AI Path — Foundations</title>
+  <meta name="description" content="Seven modules on using AI in the real world: AI for business, personal AI workflows, advanced business automation, applied AI engineering, MLOps, the philosophy of intelligence, and a capstone.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body class="page-applied" data-page="applied">
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">Foundations<span class="spark">.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="ai.html">AI Path</a>
+      <a href="robotics.html">Robotics Path</a>
+      <a href="applied.html" class="active">Applied AI</a>
+      <a href="resources.html">Resource Library</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>The <span>Applied AI</span> Path</h1>
+    <p>
+      Seven modules on putting AI to work — and understanding what you're working with.
+      Where the <a href="ai.html">AI path</a> teaches how the models work, this path covers
+      everything around them: the business case, personal and organizational workflows,
+      building production AI systems, and the theory and philosophy underneath. Modules 1–3
+      need no code at all; modules 4–5 assume the AI path's Stage 4 or equivalent. Every
+      module ends with assignments — check them off as you go.
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="jump-nav">
+    <a href="#m1">1 · AI for Business</a>
+    <a href="#m2">2 · Personal AI Workflows</a>
+    <a href="#m3">3 · Advanced Business Workflows</a>
+    <a href="#m4">4 · Applied AI Engineering</a>
+    <a href="#m5">5 · ML in Production</a>
+    <a href="#m6">6 · Theory &amp; Philosophy</a>
+    <a href="#m7">7 · Capstone</a>
+  </div>
+
+  <div data-progress></div>
+
+  <!-- MODULE 1 -->
+  <article class="stage" id="m1">
+    <div class="stage-head">
+      <span class="stage-num">Module 1</span>
+      <h2>AI for Business — where the value actually is</h2>
+      <span class="duration">3–5 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> think clearly about AI as an economic force — what it makes
+      cheap, which problems it fits, when to build vs. buy, and how to spot a real use case
+      under the hype. No code required; this module is judgment.
+    </p>
+    <h4>Core resources</h4>
+    <ul>
+      <li><a href="https://www.coursera.org/learn/ai-for-everyone">AI for Everyone</a> (Andrew Ng) — <span class="why">the canonical non-technical overview: what AI can and can't do, and how to run an AI project. ~6 hours.</span></li>
+      <li><a href="https://www.predictionmachines.ai/">Prediction Machines</a> (Agrawal, Gans &amp; Goldfarb) — <span class="why">the economist's frame: AI drops the cost of prediction; value shifts to data and judgment.</span></li>
+      <li><a href="https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/">Co-Intelligence</a> (Mollick) — <span class="why">the practical philosophy of working with LLMs, evidence-first.</span></li>
+    </ul>
+    <h4>Go deeper</h4>
+    <ul>
+      <li><a href="https://www.predictionmachines.ai/power-prediction">Power and Prediction</a> — <span class="why">the sequel: why the big wins come from redesigning systems, not point solutions.</span></li>
+      <li><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">McKinsey: The State of AI</a> — <span class="why">the annual survey of what enterprises actually deploy and where value shows up.</span></li>
+      <li><a href="https://aiindex.stanford.edu/">Stanford AI Index</a> — <span class="why">the rigorous data on adoption, cost curves, and economic impact.</span></li>
+      <li><a href="https://www.oneusefulthing.org/">One Useful Thing</a> (Mollick's newsletter) — <span class="why">ongoing field notes on AI and work; subscribe now.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> complete AI for Everyone and read Prediction Machines cover to cover — they are the vocabulary for everything that follows.</li>
+        <li><strong>Audit:</strong> list 15 recurring tasks from your own work (or a business you know well). Score each 1–5 on impact and AI-feasibility; shortlist the top three. Keep this list — it feeds Modules 2, 3, and 7.</li>
+        <li><strong>Write:</strong> a one-page AI opportunity memo for one shortlisted task: the problem, the proposed AI approach, the data required, the risks, and a back-of-envelope ROI.</li>
+        <li><strong>Analyze:</strong> take one job role you know and split it Prediction-Machines-style into prediction tasks vs. judgment tasks. Which half is exposed to automation? Write a paragraph.</li>
+        <li><strong>Interview:</strong> ask three people what parts of their job they'd hand to an AI tomorrow and what they'd never hand over. Note the patterns — this is your demand research.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- MODULE 2 -->
+  <article class="stage" id="m2">
+    <div class="stage-head">
+      <span class="stage-num">Module 2</span>
+      <h2>Personal AI Workflows — become the power user</h2>
+      <span class="duration">3–5 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> build a personal AI operating system. Prompting as a craft,
+      assistants with persistent context, research tools, and AI coding agents — the skills
+      that compound daily before you automate anything for anyone else.
+    </p>
+    <h4>Core resources</h4>
+    <ul>
+      <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview">Anthropic Prompt Engineering Guide</a> — <span class="why">the definitive treatment: roles, examples, chain-of-thought, structured output.</span></li>
+      <li><a href="https://www.promptingguide.ai/">Prompt Engineering Guide</a> (DAIR.AI) — <span class="why">free, comprehensive, technique-by-technique reference with research citations.</span></li>
+      <li><a href="https://www.oneusefulthing.org/">One Useful Thing</a> — <span class="why">Mollick's concrete experiments in AI-assisted work are the playbook for this module.</span></li>
+    </ul>
+    <h4>Tools to master</h4>
+    <ul>
+      <li><a href="https://claude.ai/">Claude Projects</a> / custom GPTs — <span class="why">assistants with persistent instructions and knowledge — your reusable experts.</span></li>
+      <li><a href="https://notebooklm.google.com/">NotebookLM</a> — <span class="why">source-grounded research over your own documents.</span></li>
+      <li><a href="https://claude.com/claude-code">Claude Code</a> or <a href="https://cursor.com/">Cursor</a> — <span class="why">AI coding agents — the fastest-moving category of practical AI, useful even for non-engineers.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Build:</strong> a personal prompt library — 15 reusable, parameterized prompts for your real recurring tasks (drafting, summarizing, critique, analysis), stored where you'll actually use them.</li>
+        <li><strong>Experiment:</strong> take one task and run it with a lazy one-line prompt vs. a structured prompt (role, context, examples, output format, quality bar). Document the difference — this is your proof that prompting is a skill.</li>
+        <li><strong>Do:</strong> run an "AI-first week": for every task, first ask whether AI can do half of it. Log time saved and where AI failed; the failure log is more valuable than the wins.</li>
+        <li><strong>Build:</strong> one Claude Project or custom GPT loaded with curated knowledge for a domain you work in weekly. Use it for two weeks; refine its instructions three times.</li>
+        <li><strong>Use:</strong> NotebookLM on 5+ documents from one real project and produce a briefing you'd actually send someone.</li>
+        <li><strong>Ship:</strong> use an AI coding agent to build a small working tool (a tracker, a converter, a dashboard) without writing code by hand. Note precisely where it needed your judgment.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- MODULE 3 -->
+  <article class="stage" id="m3">
+    <div class="stage-head">
+      <span class="stage-num">Module 3</span>
+      <h2>Advanced AI Business Workflows — automate the organization</h2>
+      <span class="duration">5–8 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> move from personal productivity to organizational systems:
+      LLM-powered automations, retrieval over company knowledge, agents with guardrails,
+      human-in-the-loop design, and the governance that keeps it all defensible.
+    </p>
+    <h4>Core resources</h4>
+    <ul>
+      <li><a href="https://www.anthropic.com/research/building-effective-agents">Building Effective Agents</a> (Anthropic) — <span class="why">the essay that defined the patterns: workflows vs. agents, and when each is right. Read this before building anything.</span></li>
+      <li><a href="https://docs.n8n.io/">n8n</a> — <span class="why">open-source workflow automation with first-class LLM nodes; self-hostable, the tinkerer's choice.</span></li>
+      <li><a href="https://zapier.com/">Zapier</a> / <a href="https://www.make.com/">Make</a> — <span class="why">the no-code alternatives your less-technical colleagues can co-own.</span></li>
+      <li><a href="https://modelcontextprotocol.io/">Model Context Protocol (MCP)</a> — <span class="why">the open standard for connecting AI to tools and data — the plumbing of serious AI workflows.</span></li>
+    </ul>
+    <h4>Governance &amp; risk</h4>
+    <ul>
+      <li><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework</a> — <span class="why">the reference scaffold for trustworthy-AI policy; free and readable.</span></li>
+      <li><a href="https://artificialintelligenceact.eu/">EU AI Act explainer</a> — <span class="why">the regulation shaping global compliance; know the risk tiers.</span></li>
+      <li><a href="https://hamel.dev/blog/posts/evals/">Your AI Product Needs Evals</a> (Hamel Husain) — <span class="why">evaluation applies to business workflows too: if you can't measure it, you can't trust it.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Map:</strong> one end-to-end business process (intake → work → output → follow-up) as a simple swimlane diagram. Mark each step: automate / assist / keep human.</li>
+        <li><strong>Build:</strong> a three-step automation in n8n, Zapier, or Make with at least one LLM step — e.g. inbound email → classify &amp; extract → draft response → log to a sheet or CRM. Run it on real inputs for a week.</li>
+        <li><strong>Build:</strong> an internal Q&amp;A assistant over a real document set (handbook, wiki, policies). Test it with 20 genuine questions; record accuracy honestly.</li>
+        <li><strong>Design:</strong> the human-in-the-loop layer for one automation: what confidence triggers escalation, who reviews, what gets logged. One page.</li>
+        <li><strong>Write:</strong> an AI usage &amp; governance one-pager for a team — approved tools, data that may/may not be shared, review requirements — using the NIST AI RMF as your checklist.</li>
+        <li><strong>Measure:</strong> compute the real ROI of your best automation — hours saved × loaded hourly cost, minus tool and API costs. Present it as one honest slide.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- MODULE 4 -->
+  <article class="stage" id="m4">
+    <div class="stage-head">
+      <span class="stage-num">Module 4</span>
+      <h2>Applied AI Engineering — building LLM products</h2>
+      <span class="duration">8–12 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> engineer AI systems properly: retrieval-augmented generation,
+      agents and tool use, structured outputs, and — the part that separates demos from
+      products — evaluation and observability. Assumes you can code; pairs with the
+      AI path's Stage 4.
+    </p>
+    <h4>Core resources</h4>
+    <ul>
+      <li><a href="https://www.oreilly.com/library/view/ai-engineering/9781098166298/">AI Engineering</a> (Chip Huyen) — <span class="why">the 2025 book on building applications with foundation models — evaluation, RAG, agents, inference optimization. The field's new standard text.</span></li>
+      <li><a href="https://docs.anthropic.com/">Anthropic API docs</a> + <a href="https://www.anthropic.com/research/building-effective-agents">Building Effective Agents</a> — <span class="why">tool use, structured outputs, and agent patterns from the source.</span></li>
+      <li><a href="https://hamel.dev/blog/posts/evals/">Your AI Product Needs Evals</a> (Hamel Husain) — <span class="why">the essay every AI engineer cites on making quality measurable.</span></li>
+      <li><a href="https://simonwillison.net/">Simon Willison's Weblog</a> — <span class="why">the best running documentation of what actually works when building with LLMs; read the archives, subscribe.</span></li>
+    </ul>
+    <h4>Tools to master</h4>
+    <ul>
+      <li><a href="https://modelcontextprotocol.io/">MCP</a> — <span class="why">standardized tool connections for your agents.</span></li>
+      <li><a href="https://www.promptfoo.dev/">promptfoo</a> — <span class="why">open-source prompt/RAG testing — evals as code, run on every change.</span></li>
+      <li><a href="https://huggingface.co/learn/llm-course">Hugging Face LLM course</a> — <span class="why">for the open-model side: fine-tuning, embeddings, deployment.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Build:</strong> a RAG application over a real corpus with citations — chunking, embeddings, retrieval, and answer synthesis. Document its three worst failure modes and what you tried for each.</li>
+        <li><strong>Build:</strong> an eval harness before you iterate further: 30 test cases with expected properties, scored by assertions plus an LLM judge (promptfoo or hand-rolled). Run it on every prompt or pipeline change.</li>
+        <li><strong>Build:</strong> an agent with three or more tools (search, code execution, one API of yours) via MCP or native tool use — with guardrails: input validation, spend limits, and an action log.</li>
+        <li><strong>Harden:</strong> add structured outputs (JSON schema + retries) to one pipeline and measure reliability before vs. after over 100 runs.</li>
+        <li><strong>Optimize:</strong> cut the cost or latency of one system by 50% — caching, model routing, prompt trimming — while holding eval scores flat. Write down the tradeoff curve.</li>
+        <li><strong>Publish:</strong> a technical write-up of the whole build — architecture, evals, failures, costs. This is a portfolio piece.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- MODULE 5 -->
+  <article class="stage" id="m5">
+    <div class="stage-head">
+      <span class="stage-num">Module 5</span>
+      <h2>ML in Production — systems that survive contact with reality</h2>
+      <span class="duration">6–10 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> the discipline around the model: data pipelines, deployment,
+      monitoring, drift, and feedback loops. Most AI failures in the wild are systems
+      failures, not model failures — this module is how you stop shipping them.
+    </p>
+    <h4>Core resources</h4>
+    <ul>
+      <li><a href="https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/">Designing Machine Learning Systems</a> (Chip Huyen) — <span class="why">the standard book on production ML: data, features, deployment, monitoring, the whole lifecycle.</span></li>
+      <li><a href="https://madewithml.com/">Made With ML</a> (Goku Mohandas) — <span class="why">free, end-to-end: design → data → model → deploy → iterate, with working code throughout.</span></li>
+      <li><a href="https://fullstackdeeplearning.com/">Full Stack Deep Learning</a> — <span class="why">free lectures on the whole product lifecycle of ML-powered software.</span></li>
+      <li><a href="https://developers.google.com/machine-learning/guides/rules-of-ml">Google's Rules of ML</a> — <span class="why">43 hard-won rules; rule #1 — don't be afraid to launch without ML — is worth the whole read.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> work through Made With ML end to end — it is itself a guided assignment.</li>
+        <li><strong>Build:</strong> train a classical model and deploy it as a real API — FastAPI, Docker, a health endpoint, and request logging.</li>
+        <li><strong>Build:</strong> a data pipeline with validation gates — schema checks, range checks, null policies — that refuses bad data loudly instead of failing silently.</li>
+        <li><strong>Simulate:</strong> data drift — train on one time slice, serve a shifted slice, and build the monitor that catches the degradation and alerts.</li>
+        <li><strong>Write:</strong> a full ML system design doc for a product you'd actually build: data sources, features, model choice, serving, feedback loop, failure modes, and what you'd ship <em>before</em> adding ML (rule #1).</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- MODULE 6 -->
+  <article class="stage" id="m6">
+    <div class="stage-head">
+      <span class="stage-num">Module 6</span>
+      <h2>Theory &amp; Philosophy of Intelligence</h2>
+      <span class="duration">4–8 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> the questions under the technology. What is intelligence? Does
+      prediction amount to understanding? Do machines need bodies? You'll read the primary
+      sources — Turing, Searle, Brooks, Chollet — and look inside a real model, so your
+      positions are earned rather than borrowed.
+    </p>
+    <h4>Core resources</h4>
+    <ul>
+      <li><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Computing Machinery and Intelligence</a> (Turing, 1950) — <span class="why">the founding text and the imitation game; note how many modern objections he pre-answered.</span></li>
+      <li><a href="https://home.csulb.edu/~cwallis/382/readings/482/searle.minds.brains.programs.bbs.1980.pdf">Minds, Brains, and Programs</a> (Searle, 1980) — <span class="why">the Chinese Room: the strongest classic argument that syntax isn't semantics.</span></li>
+      <li><a href="https://melaniemitchell.me/aibook/">Artificial Intelligence: A Guide for Thinking Humans</a> (Melanie Mitchell) — <span class="why">the clearest sceptical tour of what current AI does and doesn't understand.</span></li>
+      <li><a href="https://arxiv.org/abs/1911.01547">On the Measure of Intelligence</a> (Chollet, 2019) — <span class="why">a serious attempt to define intelligence as skill-acquisition efficiency; the source of the ARC benchmark.</span></li>
+    </ul>
+    <h4>Go deeper</h4>
+    <ul>
+      <li><a href="https://people.csail.mit.edu/brooks/papers/representation.pdf">Intelligence Without Representation</a> (Brooks, 1991) — <span class="why">the embodiment argument, from robotics: intelligence emerges from interaction with the world. The bridge to the robotics path.</span></li>
+      <li><a href="https://www.anthropic.com/research/mapping-mind-language-model">Mapping the Mind of a Language Model</a> (Anthropic) — <span class="why">interpretability research: what's actually inside these systems, empirically.</span></li>
+      <li><a href="http://bayes.cs.ucla.edu/WHY/">The Book of Why</a> (Judea Pearl) — <span class="why">the case that correlation-based learning can't reach causal understanding — the sharpest technical critique of pure prediction.</span></li>
+      <li><a href="https://plato.stanford.edu/entries/artificial-intelligence/">Stanford Encyclopedia of Philosophy: Artificial Intelligence</a> — <span class="why">the rigorous map of every position in these debates, with sources.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Write:</strong> 800 words — does the Chinese Room argument survive contact with modern LLMs? Take a side; steelman the other first.</li>
+        <li><strong>Do:</strong> read Chollet, then write your own one-paragraph definition of intelligence — and check which definition your favorite benchmark implicitly assumes. Do they match?</li>
+        <li><strong>Explore:</strong> spend an evening inside a real model via Anthropic's interpretability posts or <a href="https://www.neuronpedia.org/">Neuronpedia</a>; summarize one feature or circuit finding in plain language.</li>
+        <li><strong>Debate:</strong> prepare the strongest five-minute case <em>for</em> "scaling is all you need," and the strongest case against. Deliver both to someone and let them pick the winner.</li>
+        <li><strong>Write:</strong> after Brooks — do machines need bodies to be generally intelligent? Argue it with reference to both a disembodied LLM capability and a robotics failure you've seen on the other path.</li>
+        <li><strong>Discuss:</strong> run one reading discussion (two or more humans) on any text in this module. Explaining a position out loud is the eval.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- MODULE 7 -->
+  <article class="stage" id="m7">
+    <div class="stage-head">
+      <span class="stage-num">Module 7</span>
+      <h2>Capstone — an end-to-end AI initiative</h2>
+      <span class="duration">4–8 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> combine everything into one real project with a real user:
+      business case → prototype → engineered system → governance → measured results →
+      public write-up. This is the portfolio piece that proves the whole path.
+    </p>
+    <h4>Setup</h4>
+    <ul>
+      <li>Pick a real problem — from your work, a local business, a nonprofit, or a community you belong to. <span class="why">Real stakeholders, real data, real constraints; a toy problem teaches toy lessons.</span></li>
+      <li>Re-read your Module 1 workflow audit and Module 3 process map. <span class="why">The best capstone is usually already on that shortlist.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Write:</strong> the business case using your Module 1 memo format — problem, approach, data, risks, projected ROI — and get a real stakeholder to agree it's worth doing.</li>
+        <li><strong>Prototype:</strong> the workflow with Module 2/3 tools in under a week. Ugly is fine; learning what breaks is the point.</li>
+        <li><strong>Engineer:</strong> the real version with Module 4 discipline — evals from day one, structured outputs, guardrails, logging.</li>
+        <li><strong>Govern:</strong> write the risk note — data handling, failure modes, escalation, human oversight — before launch, not after.</li>
+        <li><strong>Measure:</strong> run it with real users for 2–4 weeks; collect the numbers (time saved, accuracy, satisfaction) against your projection.</li>
+        <li><strong>Publish:</strong> a case study with the honest numbers — including what underdelivered — plus the repo and a short demo video. Present it once to a live audience.</li>
+      </ul>
+    </div>
+  </article>
+
+  <p style="margin: 30px 0 10px; color: var(--ink-soft);">
+    Wanting more depth on how the models work? That's the <a href="ai.html">AI path</a>.
+    Wanting the machines to move? That's the <a href="robotics.html">Robotics path</a> —
+    and Module 6's embodiment debate is the philosophical bridge between them.
+  </p>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Foundations — a curated curriculum for AI &amp; robotics.</span>
+    <span><a href="resources.html">Library</a> · <a href="ai.html">AI</a> · <a href="robotics.html">Robotics</a> · <a href="applied.html">Applied</a></span>
+  </div>
+</footer>
+
+<script src="tracker.js"></script>
+</body>
+</html>

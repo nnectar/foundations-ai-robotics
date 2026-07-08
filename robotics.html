@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Robotics Path — Foundations</title>
+  <meta name="description" content="A six-stage self-study roadmap through robotics: electronics, kinematics, control theory, perception, ROS 2 and simulation, and modern robot learning.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+</head>
+<body class="page-robo" data-page="robotics">
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">Foundations<span class="spark">.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="ai.html">AI Path</a>
+      <a href="robotics.html" class="active">Robotics Path</a>
+      <a href="applied.html">Applied AI</a>
+      <a href="resources.html">Resource Library</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>The <span>Robotics</span> Path</h1>
+    <p>
+      Six stages from blinking an LED to robots that learn. Robotics is unforgivingly
+      interdisciplinary — mechanics, electronics, control, software, and now machine
+      learning — so this path alternates theory with hardware: every stage has something
+      you can hold, wire, or simulate. Budget note: stages 1 and 6 benefit from ~$50–150
+      of hardware; everything else can be done entirely in free simulators.
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="jump-nav">
+    <a href="#stage1">1 · Foundations &amp; Electronics</a>
+    <a href="#stage2">2 · Kinematics &amp; Dynamics</a>
+    <a href="#stage3">3 · Control Theory</a>
+    <a href="#stage4">4 · Perception &amp; Estimation</a>
+    <a href="#stage5">5 · ROS 2 &amp; Simulation</a>
+    <a href="#stage6">6 · Robot Learning</a>
+  </div>
+
+  <div data-progress></div>
+
+  <!-- STAGE 1 -->
+  <article class="stage" id="stage1">
+    <div class="stage-head">
+      <span class="stage-num">Stage 1</span>
+      <h2>Foundations — code, electronics, and a first robot</h2>
+      <span class="duration">4–8 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> comfortable Python, basic circuits, and the visceral experience
+      of making hardware move. Robotics rewards people who build early — a $40 Arduino kit
+      teaches more than a month of videos.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://www.py4e.com/">Python for Everybody</a> — <span class="why">skip if you already code; Python runs the robot brain, C++ comes later.</span></li>
+      <li><a href="https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP">Paul McWhorter's Arduino tutorials</a> + <a href="https://docs.arduino.cc/">Arduino docs</a> — <span class="why">learn electronics by doing: sensors, motors, PWM, serial.</span></li>
+      <li><a href="https://www.3blue1brown.com/topics/linear-algebra">3Blue1Brown: Essence of Linear Algebra</a> — <span class="why">rotations and transformations are robotics' native language.</span></li>
+    </ul>
+    <h4>Supplements</h4>
+    <ul>
+      <li><a href="https://robotacademy.net.au/">Peter Corke's Robot Academy</a> (intro units) — <span class="why">the gentlest serious overview of what robotics even is.</span></li>
+      <li><a href="https://www.raspberrypi.com/documentation/">Raspberry Pi docs</a> — <span class="why">when your robot needs Linux, cameras, and Python — an Arduino can't.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://www.harpercollins.com/products/the-new-breed-kate-darling">The New Breed</a> by Kate Darling — <span class="why">think about robots like animals, not mechanical humans. Reframes everything that follows.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> the Arduino ladder — blink an LED, read a button, dim with PWM, sweep a servo, read distance from an ultrasonic sensor. Five small wins in order.</li>
+        <li><strong>Tooling:</strong> learn a multimeter — measure voltage, current, and continuity on your own circuits before trusting any of them.</li>
+        <li><strong>Milestone project:</strong> build an obstacle-avoiding rover from a kit or parts — two motors, an ultrasonic sensor, an Arduino. It will be janky. Janky counts.</li>
+        <li><strong>Document:</strong> keep a build log with photos and publish it — documentation is a core robotics skill, and future-you will need the wiring diagram.</li>
+        <li><strong>Do:</strong> the 3Blue1Brown linear algebra series before starting Stage 2 — rotations and frames are about to matter enormously.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 2 -->
+  <article class="stage" id="stage2">
+    <div class="stage-head">
+      <span class="stage-num">Stage 2</span>
+      <h2>Kinematics &amp; Dynamics — how robots move</h2>
+      <span class="duration">8–12 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> the mathematical core of robotics — rigid-body transformations,
+      forward and inverse kinematics, Jacobians, and the dynamics that turn motor torques
+      into motion. This is the hardest theory stage; everything after it gets easier.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="http://hades.mech.northwestern.edu/index.php/Modern_Robotics">Modern Robotics</a> (Lynch &amp; Park) — <span class="why">free book + ~100 videos + software library. The spine of this whole path; chapters 2–6 are this stage.</span></li>
+      <li><a href="https://www.coursera.org/specializations/modernrobotics">Modern Robotics Specialization</a> (Coursera) — <span class="why">the same material with graded assignments, if you want structure. Audit free.</span></li>
+    </ul>
+    <h4>Alternatives &amp; supplements</h4>
+    <ul>
+      <li><a href="https://robotacademy.net.au/">Robot Academy</a> (kinematics masterclasses) — <span class="why">gentler videos when Lynch &amp; Park gets dense.</span></li>
+      <li><a href="https://www.pearson.com/en-us/subject-catalog/p/introduction-to-robotics-mechanics-and-control/P200000003330">Craig, Introduction to Robotics</a> — <span class="why">the classic alternative textbook; different notation, same ideas.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://www.youtube.com/@jamesbruton">James Bruton's build videos</a> — <span class="why">watch someone apply exactly this math to walking robots, for morale.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> Modern Robotics chapters 2–6 with the exercises (or Coursera courses 1–2 with graded assignments) — this is the grind stage; schedule it.</li>
+        <li><strong>Build:</strong> forward kinematics for a 3-DOF planar arm from scratch in Python, animated tracing a circle.</li>
+        <li><strong>Milestone project:</strong> numerical inverse kinematics for the same arm, verified against the Modern Robotics library's answer.</li>
+        <li><strong>Visualize:</strong> the arm's reachable workspace by sampling joint space — you'll never confuse joint space and task space again.</li>
+        <li><strong>Stretch:</strong> forward kinematics for a 6-DOF arm using the product of exponentials formula.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 3 -->
+  <article class="stage" id="stage3">
+    <div class="stage-head">
+      <span class="stage-num">Stage 3</span>
+      <h2>Control Theory — making motion obey</h2>
+      <span class="duration">6–10 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> feedback — the single most important idea in robotics. PID first,
+      then state-space, stability, and LQR. A robot without control theory is a sculpture
+      with opinions.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://www.youtube.com/@ControlLectures">Brian Douglas: Control System Lectures</a> — <span class="why">the most intuitive control videos ever made; start here.</span></li>
+      <li><a href="https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m">Steve Brunton: Control Bootcamp</a> — <span class="why">then the full modern treatment: state space, controllability, LQR, Kalman.</span></li>
+    </ul>
+    <h4>Go deeper</h4>
+    <ul>
+      <li><a href="https://underactuated.mit.edu/">Underactuated Robotics</a> (Tedrake, MIT) — <span class="why">control for legged robots and dynamic motion; free interactive book. Advanced but transformative.</span></li>
+      <li><a href="http://hades.mech.northwestern.edu/index.php/Modern_Robotics">Modern Robotics ch. 11</a> — <span class="why">robot-specific control, tied back to the Stage 2 math.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Rise_of_the_Robots_(book)">Rise of the Robots</a> by Martin Ford — <span class="why">the automation-and-jobs debate you'll be asked about at every dinner party.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> Brian Douglas's PID series in full, then Control Bootcamp through the LQR lectures.</li>
+        <li><strong>Milestone project:</strong> tune a PID controller on real hardware — a self-balancing robot or a DC motor position controller. Hand-tune it; feel what the I and D terms do.</li>
+        <li><strong>Simulate:</strong> a cart-pole in Python and stabilize it with LQR.</li>
+        <li><strong>Compare:</strong> PID vs. LQR on the same simulated pendulum — disturbance response, effort, robustness. Write up which wins where and why.</li>
+        <li><strong>Stretch:</strong> the first chapters of Underactuated Robotics with its runnable notebooks.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 4 -->
+  <article class="stage" id="stage4">
+    <div class="stage-head">
+      <span class="stage-num">Stage 4</span>
+      <h2>Perception &amp; State Estimation — knowing where you are</h2>
+      <span class="duration">6–10 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> handle uncertainty. Sensors lie, wheels slip, cameras blur —
+      probability is how robots cope. Computer vision, Kalman and particle filters, and the
+      idea behind SLAM.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://docs.opencv.org/master/d9/df8/tutorial_root.html">OpenCV tutorials</a> — <span class="why">practical vision: detection, tracking, camera calibration.</span></li>
+      <li><a href="https://www.youtube.com/@CyrillStachniss">Cyrill Stachniss's SLAM course</a> — <span class="why">full university lectures on filters, localization, and mapping, free.</span></li>
+    </ul>
+    <h4>Go deeper</h4>
+    <ul>
+      <li><a href="https://mitpress.mit.edu/9780262201629/probabilistic-robotics/">Probabilistic Robotics</a> (Thrun et al.) — <span class="why">the definitive text, from the team that won the DARPA Grand Challenge.</span></li>
+      <li><a href="https://szeliski.org/Book/">Szeliski, Computer Vision</a> — <span class="why">the comprehensive vision reference, free from the author.</span></li>
+      <li><a href="https://cs231n.stanford.edu/">Stanford CS231n</a> — <span class="why">deep-learning vision — shared with the AI path's Stage 3.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://spectrum.ieee.org/topic/robotics/">IEEE Spectrum Robotics</a> — <span class="why">start reading Video Friday weekly; you'll now recognize the techniques.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Build:</strong> a 1-D Kalman filter from scratch; plot the estimate converging through noisy measurements.</li>
+        <li><strong>Milestone project:</strong> fuse simulated noisy GPS with odometry in a 2-D extended Kalman filter to track a moving robot.</li>
+        <li><strong>Do:</strong> calibrate your webcam with OpenCV, then build a live color- or feature-based object tracker with it.</li>
+        <li><strong>Do:</strong> Stachniss's first five SLAM lectures, then explain loop closure in one written paragraph — if you can't, rewatch.</li>
+        <li><strong>Stretch:</strong> occupancy-grid mapping from a simulated lidar scan.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 5 -->
+  <article class="stage" id="stage5">
+    <div class="stage-head">
+      <span class="stage-num">Stage 5</span>
+      <h2>ROS 2 &amp; Simulation — the software stack</h2>
+      <span class="duration">8–12 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> put it all together. ROS 2 is how real robots are wired
+      together in software — nodes, topics, transforms, navigation. Simulation lets you
+      iterate without breaking hardware.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://articulatedrobotics.xyz/">Articulated Robotics</a> (Josh Newans) — <span class="why">the best ROS 2 series anywhere: build a complete mobile robot, from URDF to autonomous navigation.</span></li>
+      <li><a href="https://docs.ros.org/">ROS 2 official tutorials</a> — <span class="why">the reference you'll live in; do the beginner track completely.</span></li>
+    </ul>
+    <h4>Tools &amp; supplements</h4>
+    <ul>
+      <li><a href="https://gazebosim.org/">Gazebo</a> — <span class="why">the standard ROS-integrated simulator.</span></li>
+      <li><a href="https://www.theconstruct.ai/">The Construct</a> — <span class="why">ROS in the browser — no install battles.</span></li>
+      <li><a href="http://lavalle.pl/planning/">LaValle, Planning Algorithms</a> — <span class="why">free reference for the motion-planning theory under Nav2's hood.</span></li>
+      <li><a href="https://discourse.ros.org/">ROS Discourse</a> — <span class="why">join now; this is where your stack questions get answered.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://www.simonandschuster.com/books/Chip-War/Chris-Miller/9781982172008">Chip War</a> by Chris Miller — <span class="why">the geopolitics of the silicon your whole stack runs on.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> the complete ROS 2 beginner tutorials — CLI tools first, then the Python client library.</li>
+        <li><strong>Build:</strong> a URDF model of a differential-drive robot and visualize it in RViz.</li>
+        <li><strong>Simulate:</strong> that robot in Gazebo with a lidar and camera publishing real sensor topics.</li>
+        <li><strong>Milestone project:</strong> the robot maps a room with SLAM Toolbox and navigates to goals autonomously with Nav2.</li>
+        <li><strong>Join:</strong> ROS Discourse and ask or answer one real question — the ecosystem runs on this forum.</li>
+        <li><strong>Stretch:</strong> port the stack to a real chassis with a ~$100 lidar.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 6 -->
+  <article class="stage" id="stage6">
+    <div class="stage-head">
+      <span class="stage-num">Stage 6</span>
+      <h2>Robot Learning — where robotics meets modern AI</h2>
+      <span class="duration">ongoing</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> the frontier. Robots increasingly aren't programmed — they're
+      trained: reinforcement learning in simulation, imitation learning from demonstrations,
+      and vision-language-action models. This stage assumes the AI path's Stage 3 (deep
+      learning); do that first if you skipped it.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://huggingface.co/lerobot">LeRobot</a> (Hugging Face) — <span class="why">open-source robot learning with affordable arms; the most accessible way to train a real robot with AI, and a great community.</span></li>
+      <li><a href="https://huggingface.co/learn/deep-rl-course">Hugging Face Deep RL Course</a> + <a href="http://incompleteideas.net/book/the-book.html">Sutton &amp; Barto</a> — <span class="why">shared with the AI path — learning from interaction is the bridge between the fields.</span></li>
+    </ul>
+    <h4>Go deeper</h4>
+    <ul>
+      <li><a href="https://manipulation.mit.edu/">Robotic Manipulation</a> (Tedrake, MIT) — <span class="why">free course/book on perception-planning-control for manipulation, the field's central problem.</span></li>
+      <li><a href="https://mujoco.org/">MuJoCo</a> · <a href="https://developer.nvidia.com/isaac/sim">Isaac Sim &amp; Isaac Lab</a> — <span class="why">the physics engines where robot policies get trained at scale.</span></li>
+      <li><a href="https://robotics-transformer2.github.io/">RT-2 and the VLA papers</a> — <span class="why">read what vision-language-action models actually are, past the humanoid hype.</span></li>
+    </ul>
+    <h4>Staying current</h4>
+    <ul>
+      <li><a href="https://www.therobotbrains.ai/">The Robot Brains Podcast</a> — <span class="why">Pieter Abbeel interviewing the people building this.</span></li>
+      <li><a href="https://spectrum.ieee.org/topic/robotics/">IEEE Spectrum Robotics</a> + <a href="https://www.stateof.ai/">State of AI Report</a> — <span class="why">journalism weekly, synthesis yearly.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> the Hugging Face Deep RL course through the PPO unit, with reading notes on Sutton &amp; Barto chapters 1–6.</li>
+        <li><strong>Build:</strong> train a locomotion policy on a Gymnasium/MuJoCo task and render the learned gait.</li>
+        <li><strong>Build:</strong> imitation learning on a LeRobot dataset with a simulated arm — the modern robot-learning workflow end to end.</li>
+        <li><strong>Read:</strong> RT-2 plus one newer VLA paper, and write 500 words on what is genuinely new versus repackaged.</li>
+        <li><strong>Stretch (milestone):</strong> build an SO-100 arm, teleoperate demonstrations, train a policy on them, and post the result to the LeRobot community.</li>
+      </ul>
+    </div>
+  </article>
+
+  <p style="margin: 30px 0 10px; color: var(--ink-soft);">
+    Need the machine-learning half of Stage 6? The <a href="ai.html">AI path</a> Stages 3–5
+    (deep learning → transformers → RL) are the prerequisite chain.
+  </p>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Foundations — a curated curriculum for AI &amp; robotics.</span>
+    <span><a href="resources.html">Library</a> · <a href="ai.html">AI</a> · <a href="robotics.html">Robotics</a> · <a href="applied.html">Applied</a></span>
+  </div>
+</footer>
+
+<script src="tracker.js"></script>
+</body>
+</html>

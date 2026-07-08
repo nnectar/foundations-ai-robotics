@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The AI Path — Foundations</title>
+  <meta name="description" content="A six-stage self-study roadmap through artificial intelligence: math, machine learning, deep learning, LLMs, reinforcement learning, and the ideas around the technology.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+</head>
+<body class="page-ai" data-page="ai">
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">Foundations<span class="spark">.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="ai.html" class="active">AI Path</a>
+      <a href="robotics.html">Robotics Path</a>
+      <a href="applied.html">Applied AI</a>
+      <a href="resources.html">Resource Library</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>The <span>AI</span> Path</h1>
+    <p>
+      Six stages from zero to genuinely understanding modern AI — where each formula comes
+      from, how the models are trained, and what the field is arguing about. Each stage has
+      one <strong>primary</strong> resource (pick it and finish it), alternatives if the
+      primary doesn't suit you, a non-technical companion, and a milestone project that
+      proves you've absorbed the stage.
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="jump-nav">
+    <a href="#stage1">1 · Foundations</a>
+    <a href="#stage2">2 · Machine Learning</a>
+    <a href="#stage3">3 · Deep Learning</a>
+    <a href="#stage4">4 · Transformers &amp; LLMs</a>
+    <a href="#stage5">5 · Reinforcement Learning</a>
+    <a href="#stage6">6 · The Bigger Picture</a>
+  </div>
+
+  <div data-progress></div>
+
+  <!-- STAGE 1 -->
+  <article class="stage" id="stage1">
+    <div class="stage-head">
+      <span class="stage-num">Stage 1</span>
+      <h2>Foundations — Python &amp; the math that matters</h2>
+      <span class="duration">4–8 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> write comfortable Python, and build visual intuition for vectors,
+      matrices, derivatives, and probability. You need intuition now and rigor later — don't
+      over-invest here before touching ML.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://www.py4e.com/">Python for Everybody</a> — <span class="why">if you're new to programming; skip if you already code.</span></li>
+      <li><a href="https://www.3blue1brown.com/topics/linear-algebra">3Blue1Brown: Essence of Linear Algebra</a> + <a href="https://www.3blue1brown.com/topics/calculus">Essence of Calculus</a> — <span class="why">~6 hours total; the best-spent hours of the entire path.</span></li>
+      <li><a href="https://www.khanacademy.org/math/statistics-probability">Khan Academy: Statistics &amp; Probability</a> — <span class="why">just the probability, distributions, and regression units.</span></li>
+    </ul>
+    <h4>Go deeper (later, on demand)</h4>
+    <ul>
+      <li><a href="https://mml-book.github.io/">Mathematics for Machine Learning</a> (free book) — <span class="why">the reference to return to whenever a formula blocks you.</span></li>
+      <li><a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/">MIT 18.06 with Gilbert Strang</a> — <span class="why">full rigor, if you fall in love with linear algebra.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://www.penguinrandomhouse.com/books/564698/genius-makers-by-cade-metz/">Genius Makers</a> by Cade Metz — <span class="why">the story of the people you're about to spend a year learning from.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Set up:</strong> install Python, Jupyter, and NumPy/pandas/Matplotlib, and create one "lab notebook" GitHub repo — every exercise from this whole path lives there.</li>
+        <li><strong>Do:</strong> finish both 3Blue1Brown series, then write a one-page cheat sheet from memory: dot products, matrix multiplication, transposes, what a determinant and an eigenvector mean.</li>
+        <li><strong>Build:</strong> load a real CSV and compute mean, variance, and correlations with raw Python loops — no library calls — then verify against pandas.</li>
+        <li><strong>Milestone project:</strong> fit a line to real data using the normal equation you derive yourself, and plot the fit over the points.</li>
+        <li><strong>Stretch:</strong> solve the same fit with gradient descent and watch it converge to the identical answer — you've now met the algorithm that trains everything.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 2 -->
+  <article class="stage" id="stage2">
+    <div class="stage-head">
+      <span class="stage-num">Stage 2</span>
+      <h2>Classical Machine Learning</h2>
+      <span class="duration">6–10 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> understand the core loop of all ML — model, loss, optimization,
+      generalization — through regression, classification, and trees. Everything in deep
+      learning is this loop with bigger models.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://www.coursera.org/specializations/machine-learning-introduction">Andrew Ng's Machine Learning Specialization</a> — <span class="why">the canonical on-ramp; audit for free.</span></li>
+    </ul>
+    <h4>Alternatives &amp; supplements</h4>
+    <ul>
+      <li><a href="https://developers.google.com/machine-learning/crash-course">Google ML Crash Course</a> — <span class="why">faster and more hands-on, if you prefer doing to lectures.</span></li>
+      <li><a href="https://www.statlearning.com/">An Introduction to Statistical Learning</a> — <span class="why">free textbook; the rigorous complement to Ng.</span></li>
+      <li><a href="https://www.youtube.com/@statquest">StatQuest</a> — <span class="why">when any single concept won't click, there's a StatQuest for it.</span></li>
+      <li><a href="https://cs229.stanford.edu/">Stanford CS229</a> — <span class="why">the full mathematical treatment, when you want it.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Weapons_of_Math_Destruction">Weapons of Math Destruction</a> by Cathy O'Neil — <span class="why">what happens when the models you're now building get deployed carelessly.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Do:</strong> complete the primary course including every lab — watching without the labs doesn't count.</li>
+        <li><strong>Build:</strong> implement k-nearest-neighbors, logistic regression, and a decision tree from scratch in NumPy, then benchmark each against scikit-learn on the same dataset.</li>
+        <li><strong>Tooling:</strong> get fluent with scikit-learn pipelines and cross-validation — train/test leakage is the classic beginner scar; learn to prevent it structurally.</li>
+        <li><strong>Milestone project:</strong> enter a beginner <a href="https://www.kaggle.com/learn">Kaggle</a> competition (Titanic or House Prices) and beat the baseline with a model you can fully explain — every feature, every hyperparameter.</li>
+        <li><strong>Write:</strong> 500 words explaining the bias–variance tradeoff to a non-technical friend. Then actually give it to one and revise until they get it.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 3 -->
+  <article class="stage" id="stage3">
+    <div class="stage-head">
+      <span class="stage-num">Stage 3</span>
+      <h2>Deep Learning</h2>
+      <span class="duration">8–12 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> understand neural networks well enough to build one from scratch —
+      backpropagation with your own hands — then train real models in PyTorch.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://karpathy.ai/zero-to-hero.html">Karpathy: Neural Networks — Zero to Hero</a> — <span class="why">build backprop, then a language model, from scratch. The highest-signal free DL course in existence.</span></li>
+      <li><a href="https://pytorch.org/tutorials/">PyTorch Tutorials</a> — <span class="why">the framework everything runs on; do the 60-minute blitz alongside.</span></li>
+    </ul>
+    <h4>Alternatives &amp; supplements</h4>
+    <ul>
+      <li><a href="https://course.fast.ai/">fast.ai: Practical Deep Learning</a> — <span class="why">top-down alternative: train real models in lesson one, understand later.</span></li>
+      <li><a href="https://www.3blue1brown.com/topics/neural-networks">3Blue1Brown: Neural Networks series</a> — <span class="why">the visual intuition to watch before or alongside.</span></li>
+      <li><a href="https://udlbook.github.io/udlbook/">Understanding Deep Learning</a> (Prince) — <span class="why">the best modern theory book, free.</span></li>
+      <li><a href="https://d2l.ai/">Dive into Deep Learning</a> — <span class="why">free interactive book, every concept with runnable code.</span></li>
+      <li><a href="https://cs231n.stanford.edu/">Stanford CS231n</a> — <span class="why">if you want the computer-vision route through DL.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://www.macmillanpublishers.com/books/9781250897930/theworldsisee">The Worlds I See</a> by Fei-Fei Li — <span class="why">the human story behind ImageNet, the dataset that made this stage's techniques work.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Build:</strong> code along with Karpathy's micrograd — a working backpropagation engine from scratch. Don't copy-paste; type it, break it, fix it.</li>
+        <li><strong>Milestone project:</strong> a neural network with backprop in plain NumPy — no autograd — trained on MNIST. Then reimplement in PyTorch and verify you match results, faster.</li>
+        <li><strong>Build:</strong> train a CNN on CIFAR-10 with data augmentation, and keep an experiment log of every run — hypothesis, change, result. The log habit is the real skill.</li>
+        <li><strong>Ship:</strong> fine-tune a pretrained vision model on a dataset you collect yourself (your pets, your bookshelf, your neighborhood), and deploy it as a Gradio demo on Hugging Face Spaces.</li>
+        <li><strong>Write:</strong> a short post on your most surprising training failure and how you diagnosed it.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 4 -->
+  <article class="stage" id="stage4">
+    <div class="stage-head">
+      <span class="stage-num">Stage 4</span>
+      <h2>Transformers &amp; Large Language Models</h2>
+      <span class="duration">8–12 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> understand the architecture behind modern AI — attention,
+      pretraining, fine-tuning, RLHF — and build with it: from training a tiny GPT to
+      shipping an LLM-powered application.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="https://jalammar.github.io/illustrated-transformer/">The Illustrated Transformer</a> → <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a> — <span class="why">explainer first, then the actual landmark paper.</span></li>
+      <li><a href="https://karpathy.ai/zero-to-hero.html">Karpathy: "Let's build GPT"</a> — <span class="why">the Zero-to-Hero finale: a working GPT, from scratch, in a few hundred lines.</span></li>
+      <li><a href="https://huggingface.co/learn/llm-course">Hugging Face LLM Course</a> — <span class="why">the practical toolkit: transformers library, fine-tuning, deployment.</span></li>
+    </ul>
+    <h4>Alternatives &amp; supplements</h4>
+    <ul>
+      <li><a href="https://www.youtube.com/watch?v=zjkBMFhNj_g">Karpathy: Intro to LLMs (1-hr talk)</a> — <span class="why">the big picture in one sitting; share it with non-technical friends too.</span></li>
+      <li><a href="https://web.stanford.edu/class/cs224n/">Stanford CS224n</a> — <span class="why">the full university NLP treatment.</span></li>
+      <li><a href="https://docs.anthropic.com/">Anthropic docs &amp; prompt engineering guides</a> — <span class="why">building reliably with frontier models: prompting, tool use, agents.</span></li>
+      <li><a href="https://arxiv.org/abs/2005.14165">GPT-3 paper</a> — <span class="why">where in-context learning became undeniable.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/">Co-Intelligence</a> by Ethan Mollick — <span class="why">the practical philosophy of working with these systems.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Build:</strong> train a character-level GPT (nanoGPT-style) on a text corpus you care about — song lyrics, your own writing, a favorite author.</li>
+        <li><strong>Do:</strong> the Hugging Face LLM course, then fine-tune a small open model with LoRA on a task of your choosing.</li>
+        <li><strong>Build:</strong> a RAG chatbot over your own documents with citations, using a frontier model API — the canonical applied-LLM project.</li>
+        <li><strong>Evaluate:</strong> create a 20-case eval set for that chatbot, then iterate the system prompt until measured accuracy improves. Prompting without evals is guessing.</li>
+        <li><strong>Ship:</strong> put one LLM-powered app in front of one real user and collect their honest feedback. (The <a href="applied.html">Applied AI path</a> goes much deeper here.)</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 5 -->
+  <article class="stage" id="stage5">
+    <div class="stage-head">
+      <span class="stage-num">Stage 5</span>
+      <h2>Reinforcement Learning</h2>
+      <span class="duration">6–10 weeks</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> understand learning from interaction — value functions, policy
+      gradients, exploration — the paradigm behind AlphaGo, RLHF, and robot learning. This is
+      also the main bridge into robotics.
+    </p>
+    <h4>Primary</h4>
+    <ul>
+      <li><a href="http://incompleteideas.net/book/the-book.html">Sutton &amp; Barto: Reinforcement Learning</a> (chapters 1–6, 13) — <span class="why">the field's bible, free from the authors.</span></li>
+      <li><a href="https://huggingface.co/learn/deep-rl-course">Hugging Face Deep RL Course</a> — <span class="why">hands-on: train real agents while you read the theory.</span></li>
+    </ul>
+    <h4>Alternatives &amp; supplements</h4>
+    <ul>
+      <li><a href="https://www.davidsilver.uk/teaching/">David Silver's RL lectures</a> — <span class="why">the classic video companion to Sutton &amp; Barto.</span></li>
+      <li><a href="https://spinningup.openai.com/">OpenAI Spinning Up</a> — <span class="why">from equations to working policy-gradient code.</span></li>
+    </ul>
+    <h4>Non-technical companion</h4>
+    <ul>
+      <li><a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">The Bitter Lesson</a> by Rich Sutton — <span class="why">two pages, and the most-argued-about essay in AI. You now know enough to have an opinion.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Build:</strong> tabular Q-learning on a gridworld, from scratch — watch the value function propagate backwards from the reward.</li>
+        <li><strong>Milestone project:</strong> solve LunarLander in Gymnasium with a DQN or PPO you implemented yourself — no RL libraries for the algorithm itself.</li>
+        <li><strong>Benchmark:</strong> run Stable-Baselines3's implementation on the same task and explain every gap between its performance and yours.</li>
+        <li><strong>Write:</strong> a short post on the hyperparameter that surprised you most — RL is notoriously sensitive, and articulating why builds real intuition.</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- STAGE 6 -->
+  <article class="stage" id="stage6">
+    <div class="stage-head">
+      <span class="stage-num">Stage 6</span>
+      <h2>The Bigger Picture — alignment, ethics, and staying current</h2>
+      <span class="duration">ongoing</span>
+    </div>
+    <p class="goal">
+      <strong>Goal:</strong> understand the debates that shape the field — safety, ethics,
+      policy, economics — and build the habits that keep your knowledge alive as it moves.
+    </p>
+    <h4>Read (pick three)</h4>
+    <ul>
+      <li><a href="https://brianchristian.org/the-alignment-problem/">The Alignment Problem</a> (Christian) — <span class="why">the single best book bridging technical and human questions.</span></li>
+      <li><a href="https://en.wikipedia.org/wiki/Human_Compatible">Human Compatible</a> (Russell) — <span class="why">why fixed objectives are dangerous, from the textbook's co-author.</span></li>
+      <li><a href="https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/">Atlas of AI</a> (Crawford) — <span class="why">the materialist critique: minerals, labor, and power.</span></li>
+      <li><a href="https://the-coming-wave.com/">The Coming Wave</a> (Suleyman) — <span class="why">the containment problem, from a lab founder.</span></li>
+      <li><a href="https://darioamodei.com/machines-of-loving-grace">Machines of Loving Grace</a> (Amodei) — <span class="why">what going well would concretely look like.</span></li>
+      <li><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Computing Machinery and Intelligence</a> (Turing, 1950) — <span class="why">the founding document; still sharp.</span></li>
+    </ul>
+    <h4>Subscribe (pick two)</h4>
+    <ul>
+      <li><a href="https://importai.substack.com/">Import AI</a> — <span class="why">research + policy, weekly, by Jack Clark.</span></li>
+      <li><a href="https://www.deeplearning.ai/the-batch/">The Batch</a> — <span class="why">the gentlest weekly digest.</span></li>
+      <li><a href="https://www.interconnects.ai/">Interconnects</a> — <span class="why">how frontier models are actually trained.</span></li>
+      <li><a href="https://www.dwarkesh.com/">Dwarkesh Podcast</a> · <a href="https://lexfridman.com/podcast/">Lex Fridman</a> · <a href="https://www.nytimes.com/column/hard-fork">Hard Fork</a> — <span class="why">rigorous / long-form / accessible, respectively.</span></li>
+    </ul>
+    <h4>Annual check-ins</h4>
+    <ul>
+      <li><a href="https://www.stateof.ai/">State of AI Report</a> + <a href="https://aiindex.stanford.edu/">Stanford AI Index</a> — <span class="why">read both each year and you're never more than 12 months behind.</span></li>
+    </ul>
+    <div class="assignments">
+      <h4>Assignments</h4>
+      <ul>
+        <li><strong>Read:</strong> three books from the list above — at least one you expect to disagree with.</li>
+        <li><strong>Milestone project:</strong> write and publish a 1,000-word position piece on one open debate (scaling vs. new ideas, open vs. closed models, how worried to be), citing at least one technical and one non-technical source you actually finished.</li>
+        <li><strong>Subscribe:</strong> two newsletters and one podcast from the list, and keep a monthly "what changed" note for three months.</li>
+        <li><strong>Do:</strong> read this year's State of AI Report and AI Index; extract your ten most important takeaways.</li>
+        <li><strong>Join:</strong> one community and make one substantive contribution — answer a question, critique a paper, share a project.</li>
+      </ul>
+    </div>
+  </article>
+
+  <p style="margin: 30px 0 10px; color: var(--ink-soft);">
+    Curious how this connects to physical machines? The
+    <a href="robotics.html">Robotics path</a> picks up exactly where Stage 5 leaves off —
+    RL and perception are the bridge. And for using all of this in the real world — business,
+    workflows, production systems, philosophy — take the <a href="applied.html">Applied AI path</a>.
+  </p>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Foundations — a curated curriculum for AI &amp; robotics.</span>
+    <span><a href="resources.html">Library</a> · <a href="ai.html">AI</a> · <a href="robotics.html">Robotics</a> · <a href="applied.html">Applied</a></span>
+  </div>
+</footer>
+
+<script src="tracker.js"></script>
+</body>
+</html>
